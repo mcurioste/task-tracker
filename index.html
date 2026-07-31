@@ -42,11 +42,21 @@
         <p id="message" aria-live="polite"></p>
 
         <section class="task-list-section">
-            <h2>Your Tasks</h2>
+            <div class="task-list-header">
+                <h2>Your Tasks</h2>
+
+                <button
+                    id="clear-completed-button"
+                    type="button"
+                >
+                    Clear Completed
+                </button>
+            </div>
 
             <ul id="task-list">
             </ul>
         </section>
+
     </main>
 
     <script src="script.js"></script>

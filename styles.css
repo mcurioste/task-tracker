@@ -144,3 +144,25 @@ button {
 .delete-button:hover {
     background-color: #850018;
 }
+
+.task-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.task-list-header h2 {
+    margin: 0;
+}
+
+#clear-completed-button {
+    padding: 8px 12px;
+    background-color: #e2e6ea;
+    color: #222;
+}
+
+#clear-completed-button:hover {
+    background-color: #d4d9de;
+}

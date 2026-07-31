@@ -276,6 +276,33 @@ Status:
 - Passed
 
 
+---
+
+### Test 13: Clear completed tasks
+
+Steps:
+
+1. Add three tasks.
+2. Mark two tasks complete.
+3. Click Clear Completed.
+4. Refresh the page.
+
+Expected result:
+
+- Completed tasks are removed.
+- Incomplete tasks remain.
+- Removed tasks do not return after refreshing.
+- No console errors appear.
+
+Actual result:
+
+- Completed tasks were removed and the incomplete task remained.
+
+Status:
+
+- Passed
+
+
 ## Defects found
 
 No defects were found during this test cycle.

@@ -2,6 +2,9 @@ const taskForm = document.getElementById("task-form");
 const taskInput = document.getElementById("task-input");
 const taskList = document.getElementById("task-list");
 const message = document.getElementById("message");
+const clearCompletedButton = document.getElementById(
+    "clear-completed-button"
+    );
 
 let tasks = loadTasks();
 
@@ -31,6 +34,15 @@ taskForm.addEventListener("submit", function (event) {
     taskInput.value = "";
     message.textContent = "";
     taskInput.focus();
+});
+
+clearCompletedButton.addEventListener("click", function () {
+    tasks = tasks.filter(function (task) {
+        return task.completed === false;
+    });
+
+    saveTasks();
+    renderTasks();
 });
 
 function renderTasks() {
