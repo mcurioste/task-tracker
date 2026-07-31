@@ -4,6 +4,12 @@ A small task-tracking application built with HTML, CSS, and JavaScript.
 
 This project was created to practice the complete software development process, including planning, coding, testing, Git, GitHub, and deployment.
 
+## Live website
+
+The deployed application is available at:
+
+https://mcurioste.github.io/task-tracker/
+
 ## Features
 
 - Add a task
